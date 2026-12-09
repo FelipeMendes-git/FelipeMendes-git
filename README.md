@@ -2,12 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:131a4a,100:2a3fd0&height=200&section=header&text=Felipe%20Dias%20Mendes&fontColor=f1f2f7&fontSize=48&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack&descAlignY=58&descSize=20" width="100%" alt="Felipe Dias Mendes, Desenvolvedor Full Stack" />
 
-<a href="https://devfelipemendes.com.br">
+<a href="https://felipe-dev-self.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=FFD43B&background=131A4A00&center=true&vCenter=true&width=640&lines=PHP+%2B+APIs+RESTful+no+dia+a+dia;React%2C+JavaScript+e+TypeScript+no+front;Integrando+IA+em+sistemas+de+verdade;Criador+do+H%C3%A9rcules%2C+assistente+de+voz+para+o+Claude" alt="Texto animado" />
 </a>
 
 <p>
-  <a href="https://devfelipemendes.com.br"><img src="https://img.shields.io/badge/Portf%C3%B3lio-devfelipemendes.com.br-131a4a?style=for-the-badge&labelColor=ffd43b&logo=googlechrome&logoColor=131a4a" alt="Portfólio" /></a>
+  <a href="https://felipe-dev-self.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-felipe--dev--self.vercel.app-131a4a?style=for-the-badge&labelColor=ffd43b&logo=googlechrome&logoColor=131a4a" alt="Portfólio" /></a>
   <a href="https://www.linkedin.com/in/felipe-dias-mendes-"><img src="https://img.shields.io/badge/LinkedIn-Felipe%20Dias%20Mendes-2a3fd0?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
@@ -51,7 +51,7 @@
       <img src="selos/qt.svg" alt="Qt" />
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://devfelipemendes.com.br">🌐 Portfólio</a></h3>
+      <h3><a href="https://felipe-dev-self.vercel.app">🌐 Portfólio</a></h3>
       Meu site pessoal, com animações e interações feitas à mão.
       <br /><br />
       <a href="https://github.com/FelipeMendes-git/felipemendesdev">Ver código</a>
